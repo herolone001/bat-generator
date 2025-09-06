@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gerador de Morcegos - Isolim</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1 class="title">🦇 Gerador de Morcegos da Isolim 🦇</h1>
+      </header>
+
+      <main>
+        <div class="bat-display">
+          <div class="image-container" id="imageContainer">
+            <img id="batImage" src="" alt="Morcego" style="display: none" />
+            <div class="placeholder" id="placeholder">
+              <span>🦇</span>
+              <p>Clique em "Gerar Morcego" para começar!</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="controls">
+          <button id="generateBtn" class="generate-btn">
+            <span class="btn-text">Gerar Morcego</span>
+            <span class="btn-icon">🦇</span>
+          </button>
+        </div>
+      </main>
+    </div>
+
+    <audio id="batSound" preload="auto">
+      <source src="bat-sound.mp3" type="audio/mpeg" />
+    </audio>
+
+    <script src="script.js"></script>
+  </body>
+</html>
